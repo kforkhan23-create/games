@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "game"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Game"
+	}
+}
